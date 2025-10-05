@@ -1,0 +1,15 @@
+{
+  "scriptFile" : "../stock-read-function-1.0.0.jar",
+  "entryPoint" : "com.inventario.stock.read.StockReadFunction.run",
+  "bindings" : [ {
+    "type" : "httpTrigger",
+    "direction" : "in",
+    "name" : "req",
+    "methods" : [ "GET" ],
+    "authLevel" : "ANONYMOUS"
+  }, {
+    "type" : "http",
+    "direction" : "out",
+    "name" : "$return"
+  } ]
+}

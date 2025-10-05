@@ -1,0 +1,3 @@
+com\inventario\stock\read\DaoStock.class
+com\inventario\stock\read\StockReadFunction.class
+com\inventario\stock\read\OracleWallet.class

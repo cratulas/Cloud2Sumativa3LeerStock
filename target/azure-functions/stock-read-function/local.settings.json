@@ -1,0 +1,11 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "FUNCTIONS_WORKER_RUNTIME": "java",
+    "DB_URL": "jdbc:oracle:thin:@bdfullstack3_high",
+    "DB_USER": "micro_user",
+    "DB_PASS": "MicroPass123",
+    "TNS_ADMIN": "C:\\Users\\mauri\\Desktop\\DuocUc\\2025\\3Bimestre2025\\DESARROLLO CLOUD NATIVE II\\S8\\Sumativa3\\Lectura\\src\\main\\resources\\Wallet_BDFullStack3"
+  }
+}
